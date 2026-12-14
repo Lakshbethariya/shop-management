@@ -20,3 +20,4 @@ Open http://localhost:3000
 - Sample data loads on first visit. Use Settings → Reset Demo Data to restore it.
 - Clearing site data in the browser also clears the saved prototype data.
 # shop-management
+# shop-management
